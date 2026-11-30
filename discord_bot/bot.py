@@ -246,6 +246,7 @@ async def tt_track_records(ctx, track = None):
         filepath_sc = get_record_line(all_histories, track, extra_txt='sc')
         filepath_nsc = get_record_line(all_histories_nsc, track, extra_txt='nsc') 
     else:
+        print(all_histories,track)
         filepath_nsc = get_record_line(all_histories, track, extra_txt='nsc') 
 
     #send the nsc stats    

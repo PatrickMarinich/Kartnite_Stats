@@ -4,8 +4,12 @@
 #and sending out the stats perodically.
 #At a minimum I will need a parser which can convert the text file that I write while playing and convert it into a usable input form, so that is the goal of this file
 
+import os
 import re
+import sys
 
+parent_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+sys.path.append(parent_dir)
 from player_profile.Constants import PLAYERS,PLAYERS_INIT,TRACK_NICKNAMES
 
 #take in a text file, return the infromation from it.

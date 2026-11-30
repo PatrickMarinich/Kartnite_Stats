@@ -6,12 +6,14 @@
 
 import math
 import random
+import sys
 import pandas as pd
 import auto_parser as parser
 import datetime as time
 import os
 
-
+parent_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+sys.path.append(parent_dir)
 from player_profile.Constants import PLAYERS_INIT,TRACK_NICKNAMES,TRACK_INDEX
 
 #--------KVR HELPERS-----------
